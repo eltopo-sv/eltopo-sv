@@ -1,7 +1,7 @@
 {
-  "fecha": "2026-11-30 23:31",
-  "total_analizados": 1635,
-  "tiempo_segundos": 1173.7,
+  "fecha": "2026-12-01 03:50",
+  "total_analizados": 1641,
+  "tiempo_segundos": 1344.6,
   "universo_usado": 1786,
   "top_long": [
     {
@@ -631,6 +631,32 @@
       }
     },
     {
+      "ticker": "FBP",
+      "score_long": 3.73,
+      "score_short": 8.53,
+      "precio": 24.110000610351562,
+      "desglose_long": {
+        "tendencia": 2.0,
+        "momentum": 4.5,
+        "volumen": 5.5,
+        "estructura": 3.0,
+        "fuerza_relativa": 1.0,
+        "volatilidad": 9.0,
+        "catalizadores": 5.0,
+        "fundamental": 5.0
+      },
+      "desglose_short": {
+        "tendencia": 10.0,
+        "momentum": 9.5,
+        "volumen": 5.5,
+        "estructura": 10.0,
+        "fuerza_relativa": 8.5,
+        "volatilidad": 9.0,
+        "catalizadores": 5.0,
+        "fundamental": 5.0
+      }
+    },
+    {
       "ticker": "HXL",
       "score_long": 3.17,
       "score_short": 8.48,
@@ -742,32 +768,6 @@
       "desglose_long": {
         "tendencia": 2.0,
         "momentum": 2.5,
-        "volumen": 7.0,
-        "estructura": 3.0,
-        "fuerza_relativa": 5.0,
-        "volatilidad": 9.0,
-        "catalizadores": 5.0,
-        "fundamental": 5.0
-      },
-      "desglose_short": {
-        "tendencia": 10.0,
-        "momentum": 9.5,
-        "volumen": 7.0,
-        "estructura": 10.0,
-        "fuerza_relativa": 5.0,
-        "volatilidad": 9.0,
-        "catalizadores": 5.0,
-        "fundamental": 5.0
-      }
-    },
-    {
-      "ticker": "CDP",
-      "score_long": 4.35,
-      "score_short": 8.4,
-      "precio": 31.4,
-      "desglose_long": {
-        "tendencia": 2.0,
-        "momentum": 4.5,
         "volumen": 7.0,
         "estructura": 3.0,
         "fuerza_relativa": 5.0,
