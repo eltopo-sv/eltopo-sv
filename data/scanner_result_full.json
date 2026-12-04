@@ -1,7 +1,7 @@
 {
-  "fecha": "2026-12-04 21:56",
-  "total_analizados": 1625,
-  "tiempo_segundos": 2245.8,
+  "fecha": "2026-12-04 23:31",
+  "total_analizados": 1617,
+  "tiempo_segundos": 2025.8,
   "universo_usado": 1786,
   "top_long": [
     {
@@ -74,32 +74,6 @@
       "desglose_short": {
         "tendencia": 2.0,
         "momentum": 0.5,
-        "volumen": 8.0,
-        "estructura": 3.0,
-        "fuerza_relativa": 1.0,
-        "volatilidad": 9.0,
-        "catalizadores": 5.0,
-        "fundamental": 5.0
-      }
-    },
-    {
-      "ticker": "EEFT",
-      "score_long": 9.05,
-      "score_short": 3.7,
-      "precio": 70.18,
-      "desglose_long": {
-        "tendencia": 10.0,
-        "momentum": 9.5,
-        "volumen": 8.0,
-        "estructura": 10.0,
-        "fuerza_relativa": 10.0,
-        "volatilidad": 9.0,
-        "catalizadores": 5.0,
-        "fundamental": 5.0
-      },
-      "desglose_short": {
-        "tendencia": 2.0,
-        "momentum": 2.5,
         "volumen": 8.0,
         "estructura": 3.0,
         "fuerza_relativa": 1.0,
@@ -369,14 +343,40 @@
       }
     },
     {
-      "ticker": "VIRT",
+      "ticker": "CUBE",
       "score_long": 8.75,
-      "score_short": 3.35,
-      "precio": 60.97999954223633,
+      "score_short": 3.6,
+      "precio": 45.03,
       "desglose_long": {
         "tendencia": 10.0,
+        "momentum": 8.0,
+        "volumen": 8.0,
+        "estructura": 10.0,
+        "fuerza_relativa": 10.0,
+        "volatilidad": 9.0,
+        "catalizadores": 5.0,
+        "fundamental": 5.0
+      },
+      "desglose_short": {
+        "tendencia": 2.0,
+        "momentum": 2.0,
+        "volumen": 8.0,
+        "estructura": 3.0,
+        "fuerza_relativa": 1.0,
+        "volatilidad": 9.0,
+        "catalizadores": 5.0,
+        "fundamental": 5.0
+      }
+    },
+    {
+      "ticker": "IBM",
+      "score_long": 8.68,
+      "score_short": 3.25,
+      "precio": 270.625,
+      "desglose_long": {
+        "tendencia": 8.5,
         "momentum": 9.5,
-        "volumen": 7.0,
+        "volumen": 9.0,
         "estructura": 10.0,
         "fuerza_relativa": 10.0,
         "volatilidad": 6.0,
@@ -385,8 +385,8 @@
       },
       "desglose_short": {
         "tendencia": 2.0,
-        "momentum": 2.5,
-        "volumen": 7.0,
+        "momentum": 0.5,
+        "volumen": 9.0,
         "estructura": 3.0,
         "fuerza_relativa": 1.0,
         "volatilidad": 5.0,
@@ -553,6 +553,32 @@
       }
     },
     {
+      "ticker": "MCHB",
+      "score_long": 3.73,
+      "score_short": 8.53,
+      "precio": 13.385,
+      "desglose_long": {
+        "tendencia": 2.0,
+        "momentum": 4.5,
+        "volumen": 5.5,
+        "estructura": 3.0,
+        "fuerza_relativa": 1.0,
+        "volatilidad": 9.0,
+        "catalizadores": 5.0,
+        "fundamental": 5.0
+      },
+      "desglose_short": {
+        "tendencia": 10.0,
+        "momentum": 9.5,
+        "volumen": 5.5,
+        "estructura": 10.0,
+        "fuerza_relativa": 8.5,
+        "volatilidad": 9.0,
+        "catalizadores": 5.0,
+        "fundamental": 5.0
+      }
+    },
+    {
       "ticker": "TD",
       "score_long": 3.55,
       "score_short": 8.45,
@@ -652,32 +678,6 @@
         "estructura": 8.0,
         "fuerza_relativa": 7.0,
         "volatilidad": 9.0,
-        "catalizadores": 5.0,
-        "fundamental": 5.0
-      }
-    },
-    {
-      "ticker": "LYB",
-      "score_long": 3.4,
-      "score_short": 8.4,
-      "precio": 55.380001068115234,
-      "desglose_long": {
-        "tendencia": 2.0,
-        "momentum": 2.5,
-        "volumen": 7.0,
-        "estructura": 3.0,
-        "fuerza_relativa": 1.0,
-        "volatilidad": 6.0,
-        "catalizadores": 5.0,
-        "fundamental": 5.0
-      },
-      "desglose_short": {
-        "tendencia": 10.0,
-        "momentum": 9.5,
-        "volumen": 7.0,
-        "estructura": 8.0,
-        "fuerza_relativa": 10.0,
-        "volatilidad": 5.0,
         "catalizadores": 5.0,
         "fundamental": 5.0
       }
