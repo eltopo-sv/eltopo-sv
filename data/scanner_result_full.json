@@ -1,7 +1,7 @@
 {
-  "fecha": "2026-12-09 00:06",
-  "total_analizados": 1598,
-  "tiempo_segundos": 866.0,
+  "fecha": "2026-12-09 02:04",
+  "total_analizados": 1600,
+  "tiempo_segundos": 1697.7,
   "universo_usado": 1786,
   "top_long": [
     {
@@ -369,10 +369,10 @@
       }
     },
     {
-      "ticker": "VSTS",
+      "ticker": "OC",
       "score_long": 8.83,
       "score_short": 3.4,
-      "precio": 16.2,
+      "precio": 131.22000122070312,
       "desglose_long": {
         "tendencia": 8.5,
         "momentum": 9.5,
