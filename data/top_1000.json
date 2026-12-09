@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-09 05:45",
+  "fecha": "2026-12-09 06:55",
   "total": 1000,
   "tickers": [
     "FHI",
@@ -162,8 +162,8 @@
     "NATL",
     "ROP",
     "TMO",
-    "WMB",
     "WM",
+    "WMB",
     "ACCO",
     "ALSN",
     "AMPH",
@@ -249,8 +249,8 @@
     "KR",
     "LH",
     "MAR",
-    "MCK",
     "MCD",
+    "MCK",
     "MMS",
     "NWL",
     "PRGO",
