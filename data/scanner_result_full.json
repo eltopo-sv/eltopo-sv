@@ -1,7 +1,7 @@
 {
-  "fecha": "2026-12-11 06:31",
-  "total_analizados": 1601,
-  "tiempo_segundos": 651.3,
+  "fecha": "2026-12-11 08:21",
+  "total_analizados": 1606,
+  "tiempo_segundos": 1640.5,
   "universo_usado": 1786,
   "top_long": [
     {
@@ -113,32 +113,6 @@
       "score_long": 9.05,
       "score_short": 3.3,
       "precio": 47.67,
-      "desglose_long": {
-        "tendencia": 10.0,
-        "momentum": 9.5,
-        "volumen": 8.0,
-        "estructura": 10.0,
-        "fuerza_relativa": 10.0,
-        "volatilidad": 9.0,
-        "catalizadores": 5.0,
-        "fundamental": 5.0
-      },
-      "desglose_short": {
-        "tendencia": 2.0,
-        "momentum": 0.5,
-        "volumen": 8.0,
-        "estructura": 3.0,
-        "fuerza_relativa": 1.0,
-        "volatilidad": 9.0,
-        "catalizadores": 5.0,
-        "fundamental": 5.0
-      }
-    },
-    {
-      "ticker": "OUT",
-      "score_long": 9.05,
-      "score_short": 3.3,
-      "precio": 34.0,
       "desglose_long": {
         "tendencia": 10.0,
         "momentum": 9.5,
@@ -390,6 +364,32 @@
         "estructura": 3.0,
         "fuerza_relativa": 1.0,
         "volatilidad": 9.0,
+        "catalizadores": 5.0,
+        "fundamental": 5.0
+      }
+    },
+    {
+      "ticker": "LOAR",
+      "score_long": 8.9,
+      "score_short": 3.5,
+      "precio": 73.605,
+      "desglose_long": {
+        "tendencia": 10.0,
+        "momentum": 9.5,
+        "volumen": 8.0,
+        "estructura": 10.0,
+        "fuerza_relativa": 10.0,
+        "volatilidad": 6.0,
+        "catalizadores": 5.0,
+        "fundamental": 5.0
+      },
+      "desglose_short": {
+        "tendencia": 2.0,
+        "momentum": 2.5,
+        "volumen": 8.0,
+        "estructura": 3.0,
+        "fuerza_relativa": 1.0,
+        "volatilidad": 5.0,
         "catalizadores": 5.0,
         "fundamental": 5.0
       }
