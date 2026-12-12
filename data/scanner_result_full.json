@@ -1,7 +1,7 @@
 {
-  "fecha": "2026-12-12 06:29",
-  "total_analizados": 1595,
-  "tiempo_segundos": 668.6,
+  "fecha": "2026-12-12 08:27",
+  "total_analizados": 1596,
+  "tiempo_segundos": 1738.4,
   "universo_usado": 1786,
   "top_long": [
     {
@@ -23,6 +23,32 @@
         "tendencia": 2.0,
         "momentum": 0.5,
         "volumen": 9.0,
+        "estructura": 3.0,
+        "fuerza_relativa": 1.0,
+        "volatilidad": 9.0,
+        "catalizadores": 5.0,
+        "fundamental": 5.0
+      }
+    },
+    {
+      "ticker": "QSR",
+      "score_long": 9.05,
+      "score_short": 3.3,
+      "precio": 79.83000183105469,
+      "desglose_long": {
+        "tendencia": 10.0,
+        "momentum": 9.5,
+        "volumen": 8.0,
+        "estructura": 10.0,
+        "fuerza_relativa": 10.0,
+        "volatilidad": 9.0,
+        "catalizadores": 5.0,
+        "fundamental": 5.0
+      },
+      "desglose_short": {
+        "tendencia": 2.0,
+        "momentum": 0.5,
+        "volumen": 8.0,
         "estructura": 3.0,
         "fuerza_relativa": 1.0,
         "volatilidad": 9.0,
@@ -367,32 +393,6 @@
         "catalizadores": 5.0,
         "fundamental": 5.0
       }
-    },
-    {
-      "ticker": "COR",
-      "score_long": 8.68,
-      "score_short": 2.92,
-      "precio": 361.73,
-      "desglose_long": {
-        "tendencia": 10.0,
-        "momentum": 9.5,
-        "volumen": 5.5,
-        "estructura": 10.0,
-        "fuerza_relativa": 10.0,
-        "volatilidad": 9.0,
-        "catalizadores": 5.0,
-        "fundamental": 5.0
-      },
-      "desglose_short": {
-        "tendencia": 2.0,
-        "momentum": 0.5,
-        "volumen": 5.5,
-        "estructura": 3.0,
-        "fuerza_relativa": 1.0,
-        "volatilidad": 9.0,
-        "catalizadores": 5.0,
-        "fundamental": 5.0
-      }
     }
   ],
   "top_short": [
@@ -605,32 +605,6 @@
       }
     },
     {
-      "ticker": "STLD",
-      "score_long": 3.55,
-      "score_short": 8.48,
-      "precio": 208.83,
-      "desglose_long": {
-        "tendencia": 2.0,
-        "momentum": 2.5,
-        "volumen": 8.0,
-        "estructura": 3.0,
-        "fuerza_relativa": 1.0,
-        "volatilidad": 6.0,
-        "catalizadores": 5.0,
-        "fundamental": 5.0
-      },
-      "desglose_short": {
-        "tendencia": 8.5,
-        "momentum": 9.5,
-        "volumen": 8.0,
-        "estructura": 10.0,
-        "fuerza_relativa": 10.0,
-        "volatilidad": 5.0,
-        "catalizadores": 5.0,
-        "fundamental": 5.0
-      }
-    },
-    {
       "ticker": "SU",
       "score_long": 4.0,
       "score_short": 8.45,
@@ -781,6 +755,32 @@
         "volumen": 10.0,
         "estructura": 10.0,
         "fuerza_relativa": 7.0,
+        "volatilidad": 3.0,
+        "catalizadores": 5.0,
+        "fundamental": 5.0
+      }
+    },
+    {
+      "ticker": "THRM",
+      "score_long": 3.25,
+      "score_short": 8.45,
+      "precio": 27.01,
+      "desglose_long": {
+        "tendencia": 2.0,
+        "momentum": 2.5,
+        "volumen": 7.0,
+        "estructura": 3.0,
+        "fuerza_relativa": 1.0,
+        "volatilidad": 3.0,
+        "catalizadores": 5.0,
+        "fundamental": 5.0
+      },
+      "desglose_short": {
+        "tendencia": 10.0,
+        "momentum": 9.5,
+        "volumen": 7.0,
+        "estructura": 10.0,
+        "fuerza_relativa": 8.5,
         "volatilidad": 3.0,
         "catalizadores": 5.0,
         "fundamental": 5.0
