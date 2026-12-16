@@ -1,7 +1,7 @@
 {
-  "fecha": "2026-12-16 21:44",
-  "total_analizados": 1600,
-  "tiempo_segundos": 937.0,
+  "fecha": "2026-12-16 23:11",
+  "total_analizados": 1598,
+  "tiempo_segundos": 1200.2,
   "universo_usado": 1786,
   "top_long": [
     {
@@ -397,6 +397,32 @@
   ],
   "top_short": [
     {
+      "ticker": "INVA",
+      "score_long": 3.85,
+      "score_short": 9.05,
+      "precio": 18.07,
+      "desglose_long": {
+        "tendencia": 2.0,
+        "momentum": 2.5,
+        "volumen": 9.0,
+        "estructura": 3.0,
+        "fuerza_relativa": 1.0,
+        "volatilidad": 9.0,
+        "catalizadores": 5.0,
+        "fundamental": 5.0
+      },
+      "desglose_short": {
+        "tendencia": 10.0,
+        "momentum": 9.5,
+        "volumen": 9.0,
+        "estructura": 10.0,
+        "fuerza_relativa": 8.5,
+        "volatilidad": 9.0,
+        "catalizadores": 5.0,
+        "fundamental": 5.0
+      }
+    },
+    {
       "ticker": "CM",
       "score_long": 3.7,
       "score_short": 8.9,
@@ -475,27 +501,27 @@
       }
     },
     {
-      "ticker": "INVA",
+      "ticker": "NMRK",
       "score_long": 3.55,
-      "score_short": 8.75,
-      "precio": 18.079999923706055,
+      "score_short": 8.7,
+      "precio": 10.15,
       "desglose_long": {
         "tendencia": 2.0,
         "momentum": 2.5,
-        "volumen": 7.0,
+        "volumen": 8.0,
         "estructura": 3.0,
         "fuerza_relativa": 1.0,
-        "volatilidad": 9.0,
+        "volatilidad": 6.0,
         "catalizadores": 5.0,
         "fundamental": 5.0
       },
       "desglose_short": {
         "tendencia": 10.0,
         "momentum": 9.5,
-        "volumen": 7.0,
+        "volumen": 8.0,
         "estructura": 10.0,
         "fuerza_relativa": 8.5,
-        "volatilidad": 9.0,
+        "volatilidad": 5.0,
         "catalizadores": 5.0,
         "fundamental": 5.0
       }
@@ -521,32 +547,6 @@
         "volumen": 9.0,
         "estructura": 10.0,
         "fuerza_relativa": 7.0,
-        "volatilidad": 5.0,
-        "catalizadores": 5.0,
-        "fundamental": 5.0
-      }
-    },
-    {
-      "ticker": "NMRK",
-      "score_long": 3.55,
-      "score_short": 8.7,
-      "precio": 10.15,
-      "desglose_long": {
-        "tendencia": 2.0,
-        "momentum": 2.5,
-        "volumen": 8.0,
-        "estructura": 3.0,
-        "fuerza_relativa": 1.0,
-        "volatilidad": 6.0,
-        "catalizadores": 5.0,
-        "fundamental": 5.0
-      },
-      "desglose_short": {
-        "tendencia": 10.0,
-        "momentum": 9.5,
-        "volumen": 8.0,
-        "estructura": 10.0,
-        "fuerza_relativa": 8.5,
         "volatilidad": 5.0,
         "catalizadores": 5.0,
         "fundamental": 5.0
@@ -709,32 +709,6 @@
       }
     },
     {
-      "ticker": "PM",
-      "score_long": 3.33,
-      "score_short": 8.53,
-      "precio": 177.0,
-      "desglose_long": {
-        "tendencia": 2.0,
-        "momentum": 2.5,
-        "volumen": 5.5,
-        "estructura": 3.0,
-        "fuerza_relativa": 1.0,
-        "volatilidad": 9.0,
-        "catalizadores": 5.0,
-        "fundamental": 5.0
-      },
-      "desglose_short": {
-        "tendencia": 10.0,
-        "momentum": 9.5,
-        "volumen": 5.5,
-        "estructura": 10.0,
-        "fuerza_relativa": 8.5,
-        "volatilidad": 9.0,
-        "catalizadores": 5.0,
-        "fundamental": 5.0
-      }
-    },
-    {
       "ticker": "MS",
       "score_long": 3.33,
       "score_short": 8.53,
@@ -761,13 +735,13 @@
       }
     },
     {
-      "ticker": "NMIH",
-      "score_long": 3.73,
+      "ticker": "PM",
+      "score_long": 3.33,
       "score_short": 8.53,
-      "precio": 36.5099983215332,
+      "precio": 177.0,
       "desglose_long": {
         "tendencia": 2.0,
-        "momentum": 4.5,
+        "momentum": 2.5,
         "volumen": 5.5,
         "estructura": 3.0,
         "fuerza_relativa": 1.0,
@@ -782,6 +756,32 @@
         "estructura": 10.0,
         "fuerza_relativa": 8.5,
         "volatilidad": 9.0,
+        "catalizadores": 5.0,
+        "fundamental": 5.0
+      }
+    },
+    {
+      "ticker": "WMS",
+      "score_long": 3.17,
+      "score_short": 8.48,
+      "precio": 114.3,
+      "desglose_long": {
+        "tendencia": 2.0,
+        "momentum": 2.5,
+        "volumen": 5.5,
+        "estructura": 3.0,
+        "fuerza_relativa": 1.0,
+        "volatilidad": 6.0,
+        "catalizadores": 5.0,
+        "fundamental": 5.0
+      },
+      "desglose_short": {
+        "tendencia": 10.0,
+        "momentum": 9.5,
+        "volumen": 5.5,
+        "estructura": 10.0,
+        "fuerza_relativa": 10.0,
+        "volatilidad": 5.0,
         "catalizadores": 5.0,
         "fundamental": 5.0
       }
