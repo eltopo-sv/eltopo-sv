@@ -1,7 +1,7 @@
 {
-  "fecha": "2026-12-16 23:11",
+  "fecha": "2026-12-17 14:03",
   "total_analizados": 1598,
-  "tiempo_segundos": 1200.2,
+  "tiempo_segundos": 679.5,
   "universo_usado": 1786,
   "top_long": [
     {
@@ -709,10 +709,10 @@
       }
     },
     {
-      "ticker": "MS",
+      "ticker": "PM",
       "score_long": 3.33,
       "score_short": 8.53,
-      "precio": 161.335,
+      "precio": 177.0,
       "desglose_long": {
         "tendencia": 2.0,
         "momentum": 2.5,
@@ -735,10 +735,10 @@
       }
     },
     {
-      "ticker": "PM",
+      "ticker": "MS",
       "score_long": 3.33,
       "score_short": 8.53,
-      "precio": 177.0,
+      "precio": 161.335,
       "desglose_long": {
         "tendencia": 2.0,
         "momentum": 2.5,
