@@ -1,7 +1,7 @@
 {
-  "fecha": "2026-12-19 00:27",
-  "total_analizados": 1881,
-  "tiempo_segundos": 1517.2,
+  "fecha": "2026-12-19 01:28",
+  "total_analizados": 1887,
+  "tiempo_segundos": 1488.0,
   "top_long": [
     {
       "ticker": "CCL",
@@ -552,32 +552,6 @@
       }
     },
     {
-      "ticker": "OGC",
-      "score_long": 3.7,
-      "score_short": 9.0,
-      "precio": 24.420000076293945,
-      "desglose_long": {
-        "tendencia": 2.0,
-        "momentum": 2.5,
-        "volumen": 9.0,
-        "estructura": 3.0,
-        "fuerza_relativa": 1.0,
-        "volatilidad": 6.0,
-        "catalizadores": 5.0,
-        "fundamental": 5.0
-      },
-      "desglose_short": {
-        "tendencia": 10.0,
-        "momentum": 9.5,
-        "volumen": 9.0,
-        "estructura": 10.0,
-        "fuerza_relativa": 10.0,
-        "volatilidad": 5.0,
-        "catalizadores": 5.0,
-        "fundamental": 5.0
-      }
-    },
-    {
       "ticker": "BBDC",
       "score_long": 3.7,
       "score_short": 8.9,
@@ -780,6 +754,32 @@
         "volumen": 9.0,
         "estructura": 10.0,
         "fuerza_relativa": 8.5,
+        "volatilidad": 5.0,
+        "catalizadores": 5.0,
+        "fundamental": 5.0
+      }
+    },
+    {
+      "ticker": "MT",
+      "score_long": 4.05,
+      "score_short": 8.85,
+      "precio": 57.795,
+      "desglose_long": {
+        "tendencia": 2.0,
+        "momentum": 2.5,
+        "volumen": 10.0,
+        "estructura": 3.0,
+        "fuerza_relativa": 3.0,
+        "volatilidad": 6.0,
+        "catalizadores": 5.0,
+        "fundamental": 5.0
+      },
+      "desglose_short": {
+        "tendencia": 10.0,
+        "momentum": 9.5,
+        "volumen": 10.0,
+        "estructura": 10.0,
+        "fuerza_relativa": 7.0,
         "volatilidad": 5.0,
         "catalizadores": 5.0,
         "fundamental": 5.0
