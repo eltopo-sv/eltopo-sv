@@ -1,9 +1,61 @@
 {
-  "fecha": "2026-12-22 14:52",
-  "total_analizados": 1584,
-  "tiempo_segundos": 650.8,
+  "fecha": "2026-12-22 17:54",
+  "total_analizados": 1587,
+  "tiempo_segundos": 1618.8,
   "universo_usado": 1786,
   "top_long": [
+    {
+      "ticker": "ARMK",
+      "score_long": 8.68,
+      "score_short": 2.92,
+      "precio": 60.39,
+      "desglose_long": {
+        "tendencia": 10.0,
+        "momentum": 9.5,
+        "volumen": 5.5,
+        "estructura": 10.0,
+        "fuerza_relativa": 10.0,
+        "volatilidad": 9.0,
+        "catalizadores": 5.0,
+        "fundamental": 5.0
+      },
+      "desglose_short": {
+        "tendencia": 2.0,
+        "momentum": 0.5,
+        "volumen": 5.5,
+        "estructura": 3.0,
+        "fuerza_relativa": 1.0,
+        "volatilidad": 9.0,
+        "catalizadores": 5.0,
+        "fundamental": 5.0
+      }
+    },
+    {
+      "ticker": "TCBI",
+      "score_long": 8.68,
+      "score_short": 3.33,
+      "precio": 101.135,
+      "desglose_long": {
+        "tendencia": 10.0,
+        "momentum": 9.5,
+        "volumen": 5.5,
+        "estructura": 10.0,
+        "fuerza_relativa": 10.0,
+        "volatilidad": 9.0,
+        "catalizadores": 5.0,
+        "fundamental": 5.0
+      },
+      "desglose_short": {
+        "tendencia": 2.0,
+        "momentum": 2.5,
+        "volumen": 5.5,
+        "estructura": 3.0,
+        "fuerza_relativa": 1.0,
+        "volatilidad": 9.0,
+        "catalizadores": 5.0,
+        "fundamental": 5.0
+      }
+    },
     {
       "ticker": "KVUE",
       "score_long": 8.6,
@@ -26,32 +78,6 @@
         "estructura": 3.0,
         "fuerza_relativa": 1.0,
         "volatilidad": 9.0,
-        "catalizadores": 5.0,
-        "fundamental": 5.0
-      }
-    },
-    {
-      "ticker": "PACS",
-      "score_long": 8.6,
-      "score_short": 2.95,
-      "precio": 51.765,
-      "desglose_long": {
-        "tendencia": 10.0,
-        "momentum": 9.5,
-        "volumen": 7.0,
-        "estructura": 10.0,
-        "fuerza_relativa": 8.5,
-        "volatilidad": 6.0,
-        "catalizadores": 5.0,
-        "fundamental": 5.0
-      },
-      "desglose_short": {
-        "tendencia": 2.0,
-        "momentum": 0.5,
-        "volumen": 7.0,
-        "estructura": 3.0,
-        "fuerza_relativa": 1.0,
-        "volatilidad": 5.0,
         "catalizadores": 5.0,
         "fundamental": 5.0
       }
@@ -83,84 +109,6 @@
       }
     },
     {
-      "ticker": "TVTX",
-      "score_long": 8.53,
-      "score_short": 3.12,
-      "precio": 58.27,
-      "desglose_long": {
-        "tendencia": 10.0,
-        "momentum": 9.5,
-        "volumen": 5.5,
-        "estructura": 10.0,
-        "fuerza_relativa": 10.0,
-        "volatilidad": 6.0,
-        "catalizadores": 5.0,
-        "fundamental": 5.0
-      },
-      "desglose_short": {
-        "tendencia": 2.0,
-        "momentum": 2.5,
-        "volumen": 5.5,
-        "estructura": 3.0,
-        "fuerza_relativa": 1.0,
-        "volatilidad": 5.0,
-        "catalizadores": 5.0,
-        "fundamental": 5.0
-      }
-    },
-    {
-      "ticker": "TCBI",
-      "score_long": 8.53,
-      "score_short": 3.33,
-      "precio": 101.135,
-      "desglose_long": {
-        "tendencia": 10.0,
-        "momentum": 9.5,
-        "volumen": 5.5,
-        "estructura": 10.0,
-        "fuerza_relativa": 8.5,
-        "volatilidad": 9.0,
-        "catalizadores": 5.0,
-        "fundamental": 5.0
-      },
-      "desglose_short": {
-        "tendencia": 2.0,
-        "momentum": 2.5,
-        "volumen": 5.5,
-        "estructura": 3.0,
-        "fuerza_relativa": 1.0,
-        "volatilidad": 9.0,
-        "catalizadores": 5.0,
-        "fundamental": 5.0
-      }
-    },
-    {
-      "ticker": "NATL",
-      "score_long": 8.53,
-      "score_short": 3.93,
-      "precio": 49.63,
-      "desglose_long": {
-        "tendencia": 10.0,
-        "momentum": 8.0,
-        "volumen": 8.0,
-        "estructura": 10.0,
-        "fuerza_relativa": 8.5,
-        "volatilidad": 7.5,
-        "catalizadores": 5.0,
-        "fundamental": 5.0
-      },
-      "desglose_short": {
-        "tendencia": 2.0,
-        "momentum": 4.0,
-        "volumen": 8.0,
-        "estructura": 3.0,
-        "fuerza_relativa": 1.0,
-        "volatilidad": 7.5,
-        "catalizadores": 5.0,
-        "fundamental": 5.0
-      }
-    },
-    {
       "ticker": "ROKU",
       "score_long": 8.38,
       "score_short": 3.37,
@@ -187,36 +135,10 @@
       }
     },
     {
-      "ticker": "CAE",
-      "score_long": 8.38,
-      "score_short": 3.6,
-      "precio": 29.855,
-      "desglose_long": {
-        "tendencia": 8.5,
-        "momentum": 8.0,
-        "volumen": 8.0,
-        "estructura": 10.0,
-        "fuerza_relativa": 10.0,
-        "volatilidad": 9.0,
-        "catalizadores": 5.0,
-        "fundamental": 5.0
-      },
-      "desglose_short": {
-        "tendencia": 2.0,
-        "momentum": 2.0,
-        "volumen": 8.0,
-        "estructura": 3.0,
-        "fuerza_relativa": 1.0,
-        "volatilidad": 9.0,
-        "catalizadores": 5.0,
-        "fundamental": 5.0
-      }
-    },
-    {
       "ticker": "VZ",
       "score_long": 8.3,
       "score_short": 2.55,
-      "precio": 50.27,
+      "precio": 50.25,
       "desglose_long": {
         "tendencia": 10.0,
         "momentum": 9.5,
@@ -242,7 +164,7 @@
       "ticker": "TRP",
       "score_long": 8.3,
       "score_short": 2.55,
-      "precio": 68.135,
+      "precio": 67.815,
       "desglose_long": {
         "tendencia": 10.0,
         "momentum": 9.5,
@@ -268,7 +190,7 @@
       "ticker": "VRSN",
       "score_long": 8.3,
       "score_short": 2.55,
-      "precio": 336.41,
+      "precio": 336.32,
       "desglose_long": {
         "tendencia": 10.0,
         "momentum": 9.5,
@@ -294,7 +216,7 @@
       "ticker": "FOX",
       "score_long": 8.3,
       "score_short": 2.55,
-      "precio": 65.01,
+      "precio": 65.35,
       "desglose_long": {
         "tendencia": 10.0,
         "momentum": 9.5,
@@ -320,7 +242,7 @@
       "ticker": "FOXA",
       "score_long": 8.3,
       "score_short": 2.55,
-      "precio": 72.76,
+      "precio": 73.025,
       "desglose_long": {
         "tendencia": 10.0,
         "momentum": 9.5,
@@ -346,7 +268,7 @@
       "ticker": "RCI",
       "score_long": 8.3,
       "score_short": 2.55,
-      "precio": 37.52,
+      "precio": 37.695,
       "desglose_long": {
         "tendencia": 10.0,
         "momentum": 9.5,
@@ -369,10 +291,10 @@
       }
     },
     {
-      "ticker": "ARMK",
+      "ticker": "DRI",
       "score_long": 8.3,
       "score_short": 2.55,
-      "precio": 60.5,
+      "precio": 243.76,
       "desglose_long": {
         "tendencia": 10.0,
         "momentum": 9.5,
@@ -387,6 +309,84 @@
         "tendencia": 2.0,
         "momentum": 0.5,
         "volumen": 3.0,
+        "estructura": 3.0,
+        "fuerza_relativa": 1.0,
+        "volatilidad": 9.0,
+        "catalizadores": 5.0,
+        "fundamental": 5.0
+      }
+    },
+    {
+      "ticker": "NYT",
+      "score_long": 8.3,
+      "score_short": 2.55,
+      "precio": 77.565,
+      "desglose_long": {
+        "tendencia": 10.0,
+        "momentum": 9.5,
+        "volumen": 3.0,
+        "estructura": 10.0,
+        "fuerza_relativa": 10.0,
+        "volatilidad": 9.0,
+        "catalizadores": 5.0,
+        "fundamental": 5.0
+      },
+      "desglose_short": {
+        "tendencia": 2.0,
+        "momentum": 0.5,
+        "volumen": 3.0,
+        "estructura": 3.0,
+        "fuerza_relativa": 1.0,
+        "volatilidad": 9.0,
+        "catalizadores": 5.0,
+        "fundamental": 5.0
+      }
+    },
+    {
+      "ticker": "IRDM",
+      "score_long": 8.3,
+      "score_short": 4.05,
+      "precio": 48.46,
+      "desglose_long": {
+        "tendencia": 10.0,
+        "momentum": 9.5,
+        "volumen": 10.0,
+        "estructura": 3.0,
+        "fuerza_relativa": 10.0,
+        "volatilidad": 9.0,
+        "catalizadores": 5.0,
+        "fundamental": 5.0
+      },
+      "desglose_short": {
+        "tendencia": 2.0,
+        "momentum": 0.5,
+        "volumen": 10.0,
+        "estructura": 6.0,
+        "fuerza_relativa": 1.0,
+        "volatilidad": 9.0,
+        "catalizadores": 5.0,
+        "fundamental": 5.0
+      }
+    },
+    {
+      "ticker": "ZIM",
+      "score_long": 8.3,
+      "score_short": 2.92,
+      "precio": 33.435,
+      "desglose_long": {
+        "tendencia": 8.5,
+        "momentum": 9.5,
+        "volumen": 5.5,
+        "estructura": 10.0,
+        "fuerza_relativa": 10.0,
+        "volatilidad": 9.0,
+        "catalizadores": 5.0,
+        "fundamental": 5.0
+      },
+      "desglose_short": {
+        "tendencia": 2.0,
+        "momentum": 0.5,
+        "volumen": 5.5,
         "estructura": 3.0,
         "fuerza_relativa": 1.0,
         "volatilidad": 9.0,
@@ -396,32 +396,6 @@
     }
   ],
   "top_short": [
-    {
-      "ticker": "SNDR",
-      "score_long": 4.25,
-      "score_short": 8.7,
-      "precio": 27.66,
-      "desglose_long": {
-        "tendencia": 2.0,
-        "momentum": 2.5,
-        "volumen": 9.0,
-        "estructura": 3.0,
-        "fuerza_relativa": 5.0,
-        "volatilidad": 9.0,
-        "catalizadores": 5.0,
-        "fundamental": 5.0
-      },
-      "desglose_short": {
-        "tendencia": 10.0,
-        "momentum": 9.5,
-        "volumen": 9.0,
-        "estructura": 10.0,
-        "fuerza_relativa": 5.0,
-        "volatilidad": 9.0,
-        "catalizadores": 5.0,
-        "fundamental": 5.0
-      }
-    },
     {
       "ticker": "VAL",
       "score_long": 4.1,
@@ -449,10 +423,36 @@
       }
     },
     {
+      "ticker": "PPTA",
+      "score_long": 3.02,
+      "score_short": 8.38,
+      "precio": 15.82,
+      "desglose_long": {
+        "tendencia": 2.0,
+        "momentum": 2.5,
+        "volumen": 5.5,
+        "estructura": 3.0,
+        "fuerza_relativa": 1.0,
+        "volatilidad": 3.0,
+        "catalizadores": 5.0,
+        "fundamental": 5.0
+      },
+      "desglose_short": {
+        "tendencia": 10.0,
+        "momentum": 9.5,
+        "volumen": 5.5,
+        "estructura": 10.0,
+        "fuerza_relativa": 10.0,
+        "volatilidad": 3.0,
+        "catalizadores": 5.0,
+        "fundamental": 5.0
+      }
+    },
+    {
       "ticker": "MUFG",
       "score_long": 2.95,
       "score_short": 8.3,
-      "precio": 18.79,
+      "precio": 18.74,
       "desglose_long": {
         "tendencia": 2.0,
         "momentum": 2.5,
@@ -478,7 +478,7 @@
       "ticker": "HSBC",
       "score_long": 2.95,
       "score_short": 8.3,
-      "precio": 77.0,
+      "precio": 76.96,
       "desglose_long": {
         "tendencia": 2.0,
         "momentum": 2.5,
@@ -504,7 +504,7 @@
       "ticker": "USB",
       "score_long": 2.95,
       "score_short": 8.3,
-      "precio": 52.71,
+      "precio": 52.465,
       "desglose_long": {
         "tendencia": 2.0,
         "momentum": 2.5,
@@ -530,7 +530,7 @@
       "ticker": "PNC",
       "score_long": 2.95,
       "score_short": 8.3,
-      "precio": 200.275,
+      "precio": 199.39,
       "desglose_long": {
         "tendencia": 2.0,
         "momentum": 2.5,
@@ -554,35 +554,9 @@
     },
     {
       "ticker": "FITB",
-      "score_long": 2.95,
-      "score_short": 8.3,
-      "precio": 46.7,
-      "desglose_long": {
-        "tendencia": 2.0,
-        "momentum": 2.5,
-        "volumen": 3.0,
-        "estructura": 3.0,
-        "fuerza_relativa": 1.0,
-        "volatilidad": 9.0,
-        "catalizadores": 5.0,
-        "fundamental": 5.0
-      },
-      "desglose_short": {
-        "tendencia": 10.0,
-        "momentum": 9.5,
-        "volumen": 3.0,
-        "estructura": 10.0,
-        "fuerza_relativa": 10.0,
-        "volatilidad": 9.0,
-        "catalizadores": 5.0,
-        "fundamental": 5.0
-      }
-    },
-    {
-      "ticker": "TROW",
       "score_long": 3.35,
       "score_short": 8.3,
-      "precio": 94.21,
+      "precio": 46.325,
       "desglose_long": {
         "tendencia": 2.0,
         "momentum": 4.5,
@@ -605,10 +579,62 @@
       }
     },
     {
+      "ticker": "TROW",
+      "score_long": 3.35,
+      "score_short": 8.3,
+      "precio": 93.55,
+      "desglose_long": {
+        "tendencia": 2.0,
+        "momentum": 4.5,
+        "volumen": 3.0,
+        "estructura": 3.0,
+        "fuerza_relativa": 1.0,
+        "volatilidad": 9.0,
+        "catalizadores": 5.0,
+        "fundamental": 5.0
+      },
+      "desglose_short": {
+        "tendencia": 10.0,
+        "momentum": 9.5,
+        "volumen": 3.0,
+        "estructura": 10.0,
+        "fuerza_relativa": 10.0,
+        "volatilidad": 9.0,
+        "catalizadores": 5.0,
+        "fundamental": 5.0
+      }
+    },
+    {
+      "ticker": "BJ",
+      "score_long": 2.95,
+      "score_short": 8.3,
+      "precio": 95.64,
+      "desglose_long": {
+        "tendencia": 2.0,
+        "momentum": 2.5,
+        "volumen": 3.0,
+        "estructura": 3.0,
+        "fuerza_relativa": 1.0,
+        "volatilidad": 9.0,
+        "catalizadores": 5.0,
+        "fundamental": 5.0
+      },
+      "desglose_short": {
+        "tendencia": 10.0,
+        "momentum": 9.5,
+        "volumen": 3.0,
+        "estructura": 10.0,
+        "fuerza_relativa": 10.0,
+        "volatilidad": 9.0,
+        "catalizadores": 5.0,
+        "fundamental": 5.0
+      }
+    },
+    {
       "ticker": "FHN",
       "score_long": 3.35,
       "score_short": 8.3,
-      "precio": 20.155,
+      "precio": 20.095,
       "desglose_long": {
         "tendencia": 2.0,
         "momentum": 4.5,
@@ -634,7 +660,7 @@
       "ticker": "VOYA",
       "score_long": 3.35,
       "score_short": 8.3,
-      "precio": 87.87,
+      "precio": 87.77,
       "desglose_long": {
         "tendencia": 2.0,
         "momentum": 4.5,
@@ -657,14 +683,14 @@
       }
     },
     {
-      "ticker": "EMN",
-      "score_long": 3.33,
+      "ticker": "OZK",
+      "score_long": 3.35,
       "score_short": 8.3,
-      "precio": 55.48,
+      "precio": 43.47,
       "desglose_long": {
         "tendencia": 2.0,
-        "momentum": 2.5,
-        "volumen": 5.5,
+        "momentum": 4.5,
+        "volumen": 3.0,
         "estructura": 3.0,
         "fuerza_relativa": 1.0,
         "volatilidad": 9.0,
@@ -672,9 +698,9 @@
         "fundamental": 5.0
       },
       "desglose_short": {
-        "tendencia": 8.5,
+        "tendencia": 10.0,
         "momentum": 9.5,
-        "volumen": 5.5,
+        "volumen": 3.0,
         "estructura": 10.0,
         "fuerza_relativa": 10.0,
         "volatilidad": 9.0,
@@ -686,7 +712,7 @@
       "ticker": "RY",
       "score_long": 2.95,
       "score_short": 8.15,
-      "precio": 179.98,
+      "precio": 179.995,
       "desglose_long": {
         "tendencia": 2.0,
         "momentum": 2.5,
@@ -712,7 +738,7 @@
       "ticker": "TD",
       "score_long": 3.35,
       "score_short": 8.15,
-      "precio": 107.73,
+      "precio": 107.56,
       "desglose_long": {
         "tendencia": 2.0,
         "momentum": 4.5,
@@ -738,33 +764,7 @@
       "ticker": "PFE",
       "score_long": 2.95,
       "score_short": 8.15,
-      "precio": 26.315,
-      "desglose_long": {
-        "tendencia": 2.0,
-        "momentum": 2.5,
-        "volumen": 3.0,
-        "estructura": 3.0,
-        "fuerza_relativa": 1.0,
-        "volatilidad": 9.0,
-        "catalizadores": 5.0,
-        "fundamental": 5.0
-      },
-      "desglose_short": {
-        "tendencia": 10.0,
-        "momentum": 9.5,
-        "volumen": 3.0,
-        "estructura": 10.0,
-        "fuerza_relativa": 8.5,
-        "volatilidad": 9.0,
-        "catalizadores": 5.0,
-        "fundamental": 5.0
-      }
-    },
-    {
-      "ticker": "BUD",
-      "score_long": 2.95,
-      "score_short": 8.15,
-      "precio": 75.53,
+      "precio": 26.29,
       "desglose_long": {
         "tendencia": 2.0,
         "momentum": 2.5,
