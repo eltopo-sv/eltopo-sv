@@ -1,6 +1,6 @@
 {
-  "fecha": "2026-12-24 01:28",
-  "total": 894,
+  "fecha": "2026-12-24 02:42",
+  "total": 895,
   "tickers": [
     "BEPC",
     "BLFS",
@@ -685,7 +685,6 @@
     "OSK",
     "PEP",
     "SHOP",
-    "TEVA",
     "TXT",
     "VITL",
     "FIGR",
@@ -709,6 +708,7 @@
     "KRMN",
     "MFA",
     "NU",
+    "RCBC",
     "SFL",
     "SUPN",
     "ZWS",
@@ -870,6 +870,7 @@
     "RLI",
     "SDGR",
     "SXT",
+    "TEVA",
     "AVNT",
     "AVR",
     "BLSH",
