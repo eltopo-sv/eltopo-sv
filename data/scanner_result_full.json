@@ -1,7 +1,7 @@
 {
-  "fecha": "2026-12-24 21:18",
+  "fecha": "2026-12-25 14:30",
   "total_analizados": 1578,
-  "tiempo_segundos": 1159.6,
+  "tiempo_segundos": 479.1,
   "universo_usado": 1786,
   "top_long": [
     {
@@ -527,32 +527,6 @@
       }
     },
     {
-      "ticker": "HOMB",
-      "score_long": 3.35,
-      "score_short": 8.3,
-      "precio": 25.739999771118164,
-      "desglose_long": {
-        "tendencia": 2.0,
-        "momentum": 4.5,
-        "volumen": 3.0,
-        "estructura": 3.0,
-        "fuerza_relativa": 1.0,
-        "volatilidad": 9.0,
-        "catalizadores": 5.0,
-        "fundamental": 5.0
-      },
-      "desglose_short": {
-        "tendencia": 10.0,
-        "momentum": 9.5,
-        "volumen": 3.0,
-        "estructura": 10.0,
-        "fuerza_relativa": 10.0,
-        "volatilidad": 9.0,
-        "catalizadores": 5.0,
-        "fundamental": 5.0
-      }
-    },
-    {
       "ticker": "TFSL",
       "score_long": 3.35,
       "score_short": 8.3,
@@ -765,6 +739,32 @@
       "score_long": 2.95,
       "score_short": 8.15,
       "precio": 26.73,
+      "desglose_long": {
+        "tendencia": 2.0,
+        "momentum": 2.5,
+        "volumen": 3.0,
+        "estructura": 3.0,
+        "fuerza_relativa": 1.0,
+        "volatilidad": 9.0,
+        "catalizadores": 5.0,
+        "fundamental": 5.0
+      },
+      "desglose_short": {
+        "tendencia": 10.0,
+        "momentum": 9.5,
+        "volumen": 3.0,
+        "estructura": 10.0,
+        "fuerza_relativa": 8.5,
+        "volatilidad": 9.0,
+        "catalizadores": 5.0,
+        "fundamental": 5.0
+      }
+    },
+    {
+      "ticker": "BUD",
+      "score_long": 2.95,
+      "score_short": 8.15,
+      "precio": 75.48,
       "desglose_long": {
         "tendencia": 2.0,
         "momentum": 2.5,
