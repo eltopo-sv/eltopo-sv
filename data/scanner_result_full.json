@@ -1,7 +1,7 @@
 {
-  "fecha": "2026-12-25 19:22",
-  "total_analizados": 1578,
-  "tiempo_segundos": 766.3,
+  "fecha": "2026-12-25 21:35",
+  "total_analizados": 1589,
+  "tiempo_segundos": 1956.6,
   "universo_usado": 1786,
   "top_long": [
     {
@@ -239,32 +239,6 @@
       }
     },
     {
-      "ticker": "TVTX",
-      "score_long": 8.38,
-      "score_short": 3.35,
-      "precio": 58.78,
-      "desglose_long": {
-        "tendencia": 8.5,
-        "momentum": 9.5,
-        "volumen": 7.0,
-        "estructura": 10.0,
-        "fuerza_relativa": 10.0,
-        "volatilidad": 6.0,
-        "catalizadores": 5.0,
-        "fundamental": 5.0
-      },
-      "desglose_short": {
-        "tendencia": 2.0,
-        "momentum": 2.5,
-        "volumen": 7.0,
-        "estructura": 3.0,
-        "fuerza_relativa": 1.0,
-        "volatilidad": 5.0,
-        "catalizadores": 5.0,
-        "fundamental": 5.0
-      }
-    },
-    {
       "ticker": "PDD",
       "score_long": 8.3,
       "score_short": 2.95,
@@ -373,6 +347,32 @@
       "score_long": 8.3,
       "score_short": 2.55,
       "precio": 66.15,
+      "desglose_long": {
+        "tendencia": 10.0,
+        "momentum": 9.5,
+        "volumen": 3.0,
+        "estructura": 10.0,
+        "fuerza_relativa": 10.0,
+        "volatilidad": 9.0,
+        "catalizadores": 5.0,
+        "fundamental": 5.0
+      },
+      "desglose_short": {
+        "tendencia": 2.0,
+        "momentum": 0.5,
+        "volumen": 3.0,
+        "estructura": 3.0,
+        "fuerza_relativa": 1.0,
+        "volatilidad": 9.0,
+        "catalizadores": 5.0,
+        "fundamental": 5.0
+      }
+    },
+    {
+      "ticker": "APG",
+      "score_long": 8.3,
+      "score_short": 2.55,
+      "precio": 46.91,
       "desglose_long": {
         "tendencia": 10.0,
         "momentum": 9.5,
