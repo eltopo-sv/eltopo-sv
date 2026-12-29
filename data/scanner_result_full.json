@@ -1,7 +1,7 @@
 {
-  "fecha": "2026-12-28 23:21",
-  "total_analizados": 1579,
-  "tiempo_segundos": 725.8,
+  "fecha": "2026-12-29 00:45",
+  "total_analizados": 1578,
+  "tiempo_segundos": 1262.3,
   "universo_usado": 1786,
   "top_long": [
     {
@@ -213,32 +213,6 @@
       }
     },
     {
-      "ticker": "FLR",
-      "score_long": 8.53,
-      "score_short": 3.33,
-      "precio": 51.935,
-      "desglose_long": {
-        "tendencia": 10.0,
-        "momentum": 9.5,
-        "volumen": 5.5,
-        "estructura": 10.0,
-        "fuerza_relativa": 8.5,
-        "volatilidad": 9.0,
-        "catalizadores": 5.0,
-        "fundamental": 5.0
-      },
-      "desglose_short": {
-        "tendencia": 2.0,
-        "momentum": 2.5,
-        "volumen": 5.5,
-        "estructura": 3.0,
-        "fuerza_relativa": 1.0,
-        "volatilidad": 9.0,
-        "catalizadores": 5.0,
-        "fundamental": 5.0
-      }
-    },
-    {
       "ticker": "PPC",
       "score_long": 8.53,
       "score_short": 3.12,
@@ -260,6 +234,32 @@
         "estructura": 3.0,
         "fuerza_relativa": 1.0,
         "volatilidad": 5.0,
+        "catalizadores": 5.0,
+        "fundamental": 5.0
+      }
+    },
+    {
+      "ticker": "FLR",
+      "score_long": 8.53,
+      "score_short": 3.33,
+      "precio": 51.935,
+      "desglose_long": {
+        "tendencia": 10.0,
+        "momentum": 9.5,
+        "volumen": 5.5,
+        "estructura": 10.0,
+        "fuerza_relativa": 8.5,
+        "volatilidad": 9.0,
+        "catalizadores": 5.0,
+        "fundamental": 5.0
+      },
+      "desglose_short": {
+        "tendencia": 2.0,
+        "momentum": 2.5,
+        "volumen": 5.5,
+        "estructura": 3.0,
+        "fuerza_relativa": 1.0,
+        "volatilidad": 9.0,
         "catalizadores": 5.0,
         "fundamental": 5.0
       }
