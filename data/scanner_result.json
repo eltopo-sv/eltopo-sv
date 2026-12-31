@@ -1,7 +1,7 @@
 {
-  "fecha": "2026-12-30 23:42",
-  "total_analizados": 1814,
-  "tiempo_segundos": 1584.4,
+  "fecha": "2026-12-31 02:44",
+  "total_analizados": 1819,
+  "tiempo_segundos": 1702.8,
   "top_long": [
     {
       "ticker": "BEPC",
@@ -630,6 +630,32 @@
       }
     },
     {
+      "ticker": "OGC",
+      "score_long": 3.17,
+      "score_short": 8.48,
+      "precio": 23.209999084472656,
+      "desglose_long": {
+        "tendencia": 2.0,
+        "momentum": 2.5,
+        "volumen": 5.5,
+        "estructura": 3.0,
+        "fuerza_relativa": 1.0,
+        "volatilidad": 6.0,
+        "catalizadores": 5.0,
+        "fundamental": 5.0
+      },
+      "desglose_short": {
+        "tendencia": 10.0,
+        "momentum": 9.5,
+        "volumen": 5.5,
+        "estructura": 10.0,
+        "fuerza_relativa": 10.0,
+        "volatilidad": 5.0,
+        "catalizadores": 5.0,
+        "fundamental": 5.0
+      }
+    },
+    {
       "ticker": "FND",
       "score_long": 3.7,
       "score_short": 8.47,
@@ -753,32 +779,6 @@
         "momentum": 8.0,
         "volumen": 7.0,
         "estructura": 10.0,
-        "fuerza_relativa": 8.5,
-        "volatilidad": 9.0,
-        "catalizadores": 5.0,
-        "fundamental": 5.0
-      }
-    },
-    {
-      "ticker": "OTF",
-      "score_long": 4.15,
-      "score_short": 8.45,
-      "precio": 8.54,
-      "desglose_long": {
-        "tendencia": 2.0,
-        "momentum": 4.0,
-        "volumen": 9.0,
-        "estructura": 3.0,
-        "fuerza_relativa": 1.0,
-        "volatilidad": 9.0,
-        "catalizadores": 5.0,
-        "fundamental": 5.0
-      },
-      "desglose_short": {
-        "tendencia": 10.0,
-        "momentum": 8.0,
-        "volumen": 9.0,
-        "estructura": 8.0,
         "fuerza_relativa": 8.5,
         "volatilidad": 9.0,
         "catalizadores": 5.0,
